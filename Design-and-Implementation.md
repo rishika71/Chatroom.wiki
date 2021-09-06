@@ -1,7 +1,7 @@
 **An Android application where users can chat in chatrooms in real time.**
 
 ### Libraries used - 
-- Material Design
+- Material Design UI
 - Firebase (Auth, Storage, FireStore)
 - Glide
 - CircleImageView
