@@ -10,7 +10,7 @@
 ### Features -
 - Authentication (Login, Register, Reset password)
 - Registration includes User's First name, Last name, Gender, Email, City, Password, Profile pic.
-- Bottom Navigation to Users list, Chatroom, Profile, and Sign out.
+- Bottom Navigation Tab to easily navigate to Users list, Chatroom, Profile, and Sign out.
 - Better UI with Material Design.
 - You can create and name a chatroom with ease.
 - Get chats from other users in Realtime
