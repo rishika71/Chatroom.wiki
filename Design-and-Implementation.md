@@ -8,13 +8,13 @@
 - Navigation
 
 ### Features -
-- Authentication (Login, Register, Reset password)
+- Authentication (Login, Register, Reset password).
 - Registration includes User's First name, Last name, Gender, Email, City, Password, Profile pic.
 - Bottom Navigation Tab to easily navigate to Users list, Chatroom, Profile, and Sign out.
 - Better UI with Material Design.
 - You can create and name a chatroom with ease.
-- Get chats from other users in Realtime
-- Get updated list of current users reading in a particular chatroom in real time.
+- Get chats from other users inside a chatroom in real time.
+- Get updated list of current users viewing a particular chatroom in real time.
 - You can like any chat not posted by you.
 - You can delete any chat posted by you.
 - Number of likes on a chat is updated in real time.
