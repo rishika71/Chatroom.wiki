@@ -1,0 +1,34 @@
+**An Android application where users can chat in chatrooms in real time.**
+
+### Libraries used - 
+- Material Design
+- Firebase (Auth, Storage, FireStore)
+- Glide
+- CircleImageView
+- Navigation
+
+### Features -
+- Authentication (Login, Register, Reset password)
+- Registration includes User's First name, Last name, Gender, Email, City, Password, Profile pic.
+- Bottom Navigation to Users list, Chatroom, Profile, and Sign out.
+- Better UI with Material Design.
+- You can create and name a chatroom with ease.
+- Get chats from other users in Realtime
+- Get updated list of current users reading in a particular chatroom in real time.
+- You can like any chat not posted by you.
+- You can delete any chat posted by you.
+- Number of likes on a chat is updated in real time.
+- You can view list of all the users on the app and their profile information.
+- You can edit any of your profile information including email with ease.
+- Images are displayed asynchronously by the Glide library.
+
+### Database design -
+#### _Using Firebase_
+- 2 Collections - (**Profiles and Chatrooms**)
+
+- Profiles contains all of the User information including the Photo Reference of User's profile pic which links it to the unique Firebase storage file.
+> Data fields - firstname (string), lastname (string), email (string), city (string), gender (string), photoref (string/null)
+- Chatroom contains all of the Chatroom information including the Chats as a sub-collection.
+> Data fields - name (string), created_at (server timestamp), created_by (string), viewers (array), chat (collection)
+- Chat collection contains all the chat information inside selected chatroom.
+> Data fields - content (string), created_at (server timestamp), likedBy (array)
