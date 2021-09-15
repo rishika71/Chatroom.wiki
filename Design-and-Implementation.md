@@ -4,6 +4,9 @@
 - Material Design UI
 - Firebase (Auth, Storage, FireStore)
 - Glide
+- Google Maps v2
+- Google AutoComplete
+- Google Places
 - CircleImageView
 - Navigation
 
@@ -21,10 +24,13 @@
 - You can view list of all the users on the app and their profile information.
 - You can edit any of your profile information including email with ease.
 - Images are displayed asynchronously by the Glide library.
+- Request and Offer rides to users in chatroom.
+- View your rides history.
+- Send your current location in the chat.
 
 ### Database design -
 #### _Using Firebase_
-- 2 Collections - (**Profiles and Chatrooms**)
+- 5 Collections - (**Profiles, Chatrooms, Ride req, Ride offer, Trips**)
 
 - Profiles contains all of the User information including the Photo Reference of User's profile pic which links it to the unique Firebase storage file.
 > Data fields - firstname (string), lastname (string), email (string), city (string), gender (string), photoref (string/null)
