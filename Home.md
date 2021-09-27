@@ -15,6 +15,7 @@ Welcome to the Chatroom wiki!
 - Google Places
 - CircleImageView
 - Navigation
+- PrettyTime
 
 ### Features -
 - Authentication (Login, Register, Reset password).
